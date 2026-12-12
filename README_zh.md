@@ -14,6 +14,7 @@
 | [启动架构与信任边界](docs/architecture.zh.md) | PBL、XBL、ABL、GBL、AVB、原生与非原厂启动对比、签名关系、分区与 EFI 文件、ELF/PE 格式 |
 | [TEE、KeyMint、DICE 与 Attestation](docs/security-attestation.zh.md) | 安全世界、RootOfTrust、FBE、版本绑定、App 请求与证书链、RKP、局部安全机制 |
 | [English architecture overview](docs/architecture.en.md) | 英文架构概述 |
+| [使用、版本管理与官方固件恢复](docs/usage-recovery.zh.md) | 操作前检查、ADB 只读诊断、维护界面、官方刷写与恢复、OTA、故障排查 |
 
 技术文档使用 GitHub 原生 Mermaid 流程图，区分代码执行、签名验证及安全状态数据流。
 
