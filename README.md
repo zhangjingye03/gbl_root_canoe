@@ -14,6 +14,7 @@ An EDK2-based Android pre-OS research workspace. This fork's documentation focus
 | [Boot architecture and security model](docs/architecture.en.md) | Normal boot, trust dependencies, formats, AVB and attestation |
 | [Detailed architecture (Chinese)](docs/architecture.zh.md) | Boot stages, component roles, signatures, storage and file formats |
 | [TEE, KeyMint, DICE and attestation (Chinese)](docs/security-attestation.zh.md) | Secure-world data flows, encryption, key binding, RKP and certificates |
+| [Usage and official firmware recovery (Chinese)](docs/usage-recovery.zh.md) | Device checks, diagnostics, supported recovery paths, OTA and troubleshooting |
 
 The guides use GitHub-rendered Mermaid diagrams to distinguish code execution, authentication and security-state reporting.
 
